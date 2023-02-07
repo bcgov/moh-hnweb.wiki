@@ -40,6 +40,15 @@ Kibana filter provides additional capabilities to search for specific logs for i
 
 ![](https://github.com/bcgov/moh-hnweb/blob/8046-kibana-dashboard/wiki/images/mpdirect-bashboard-filter.PNG)
 
+For example, if users want to view backend logs for uat environment, they can add this filter in dashboard:
+kubernetes.flat_labels is app=mspdirect-backend-uat
+
+![](https://github.com/bcgov/moh-hnweb/blob/8046-kibana-dashboard/wiki/images/mpdirect-bashboard-filter-uat.PNG)
+
+For backend logs, users can pick any of these labels: app=mspdirect-backend, app=mspdirect-backend-uat, app=mspdirect-backend-test, app=mspdirect-backend-dev. *mspdirect-backend represents prod environment.
+For database logs, labels are: app=mspdirect-prod-patroni, app=mspdirect-uat-patroni, app=mspdirect-test-patroni, app=mspdirect-dev-patroni
+
+
 ## Additional information
 Kibana platform persists logs from the last 14 days only. For any older logs, users can connect with respective pod terminal and view the log files from logs folder.
 
