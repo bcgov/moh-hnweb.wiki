@@ -1,5 +1,5 @@
 # Brief Description
-The MSPDirect application's  backend component and database outputs application logs to log files. However accessing these logs files through OpenShift is cumbersome. To make the process easier, the output of these logs is also pushed to console. Users with the appropriate access can view the console output in Kibana. This page provides information on:
+The MSPDirect application's  backend component and database outputs application logs to log files. However accessing these logs files through OpenShift is cumbersome. To make the process easier, the output of these logs is also pushed to the console. Users with the appropriate access can view the console output in Kibana. This page provides information on:
 * How to access Kibana dashboard
 * How to view the application logs
 * How to search for specific logs
@@ -10,7 +10,7 @@ Users can access Kibana dashboard using same credentials as OpenShift platform e
 or directly via URL: https://kibana-openshift-logging.apps.silver.devops.gov.bc.ca/app/kibana. 
 All users with access to MSPDirect project in OpenShift get access to the Kibana dashboard.
 
-## View HNSESB Logs 
+## View MSPDirectLogs 
 After logging in to Kibana platform, Users can import the MSPDirect application and database dashboards via:
 
 _Management --> Saved Objects --> Import --> Select file:  moh-hnweb\openshift\kibana-resources\mspdirect-backend-dashboard.json_
@@ -31,7 +31,7 @@ By default the timeline in Kibana dashboard is 15 minutes. You can change the va
 ![](https://github.com/bcgov/moh-hnweb/blob/8046-kibana-dashboard/wiki/images/mpdirect-backend-bashboard.PNG)
 
 The MSPDirect database dashboard contains 1 visualization:
-* **MSPDirect-database-all-logs**: This visualization fetches log messages from all pods by using 'mspdirect-database-all-logs' search Objects. This search object gets messages from all of patroni databases of Mspdirect application (dev, test, uat and prod) within the selected timeframe. Users can expand the logs view by clicking ellipsis at top right of this panel.
+* **MSPDirect-database-all-logs**: This visualization fetches log messages from all pods by using 'mspdirect-database-all-logs' search Objects. This search object gets messages from all of patroni databases of MSPDirect application (dev, test, uat and prod) within the selected timeframe. Users can expand the logs view by clicking ellipsis at top right of this panel.
 
 ![](https://github.com/bcgov/moh-hnweb/blob/8046-kibana-dashboard/wiki/images/mpdirect-database-bashboard.PNG)
 
