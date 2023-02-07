@@ -18,7 +18,7 @@ _Management --> Saved Objects --> Import --> Select file:  moh-hnweb\openshift\k
 _Management --> Saved Objects --> Import --> Select file:  moh-hnweb\openshift\kibana-resources\mspdirect-database-dashboard.json_
 
 After import is successful, users can check the logs via these dashboards. 
-[dashboards](https://github.com/bcgov/moh-hnweb/blob/8046-kibana-dashboard/wiki/images/mpdirect-dashboards.PNG)
+![](https://github.com/bcgov/moh-hnweb/blob/8046-kibana-dashboard/wiki/images/mpdirect-dashboards.PNG)
 
 The MSPDirect backend dashboard contains 4 visualizations:
 * **MSPDirect-backend-all-logs**: This visualization fetches log messages from all pods by using 'mspdirect-backend-all-logs' search Objects. This search object gets messages from all pods with labels as 'mspdirect-backend', 'mspdirect-backend-uat', 'mspdirect-backend-test' and 'mspdirect-backend-dev' within the selected timeframe. Users can expand the logs view by clicking ellipsis at top right of this panel.
@@ -28,17 +28,17 @@ The MSPDirect backend dashboard contains 4 visualizations:
 
 By default the timeline in Kibana dashboard is 15 minutes. You can change the value via 'Time range' at top right corner of the page.
 
-[MSPDirect-backend-dashboard](https://github.com/bcgov/moh-hnweb/blob/8046-kibana-dashboard/wiki/images/mpdirect-backend-bashboard.PNG)
+![](https://github.com/bcgov/moh-hnweb/blob/8046-kibana-dashboard/wiki/images/mpdirect-backend-bashboard.PNG)
 
 The MSPDirect database dashboard contains 1 visualization:
 * **MSPDirect-database-all-logs**: This visualization fetches log messages from all pods by using 'mspdirect-database-all-logs' search Objects. This search object gets messages from all of patroni databases of Mspdirect application (dev, test, uat and prod) within the selected timeframe. Users can expand the logs view by clicking ellipsis at top right of this panel.
 
-[MSPDirect-database-dashboard](https://github.com/bcgov/moh-hnweb/blob/8046-kibana-dashboard/wiki/images/mpdirect-database-bashboard.PNG)
+![](https://github.com/bcgov/moh-hnweb/blob/8046-kibana-dashboard/wiki/images/mpdirect-database-bashboard.PNG)
 
 ## Searching for specific logs?
 Kibana filter provides additional capabilities to search for specific logs for instance logs from a specific pod or all pods from same application. Users can add a filter to search for specific logs in the dashboard. There are number of options available in filter criteria ranging from kubernetes fields to kibana fields. Feel free to use any filter. This will not update the dashboard unless users 'Save' dashboard after adding any filter.
 
-[filters](https://github.com/bcgov/moh-hnweb/blob/8046-kibana-dashboard/wiki/images/mpdirect-bashboard-filter.PNG)
+![](https://github.com/bcgov/moh-hnweb/blob/8046-kibana-dashboard/wiki/images/mpdirect-bashboard-filter.PNG)
 
 ## Additional information
 Kibana platform persists logs from the last 14 days only. For any older logs, users can connect with respective pod terminal and view the log files from logs folder.
