@@ -45,8 +45,9 @@ kubernetes.flat_labels is app=mspdirect-backend-uat
 
 ![](https://github.com/bcgov/moh-hnweb/blob/8046-kibana-dashboard/wiki/images/mpdirect-bashboard-filter-uat.PNG)
 
-For backend logs, users can pick any of these labels: app=mspdirect-backend, app=mspdirect-backend-uat, app=mspdirect-backend-test, app=mspdirect-backend-dev. *mspdirect-backend represents prod environment.
-For database logs, labels are: app=mspdirect-prod-patroni, app=mspdirect-uat-patroni, app=mspdirect-test-patroni, app=mspdirect-dev-patroni
+For backend logs, users can pick any of these labels: _app=mspdirect-backend_, _app=mspdirect-backend-uat_, _app=mspdirect-backend-test_, _app=mspdirect-backend-dev_. *mspdirect-backend represents prod environment.
+
+For database logs, labels are: _app=mspdirect-prod-patroni_, _app=mspdirect-uat-patroni_, _app=mspdirect-test-patroni_, _app=mspdirect-dev-patroni_
 
 
 ## Additional information
