@@ -5,7 +5,7 @@ The MSPDirect application's  backend component and database outputs application 
 * How to search for specific logs
 
 ## Access Kibana dashboard
-Users can access Kibana dashboard using same credentials as OpenShift platform either via OpenShift web console 
+Users can access the Kibana dashboard using the same credentials as OpenShift platform either via OpenShift web console 
 ![](https://github.com/bcgov/moh-hni-esb/blob/main/wiki/images/LoggingLink.PNG)
 or directly via URL: https://kibana-openshift-logging.apps.silver.devops.gov.bc.ca/app/kibana. 
 All users with access to MSPDirect project in OpenShift get access to the Kibana dashboard.
